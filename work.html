@@ -23,6 +23,7 @@ permalink: /work/
   <span class="sr-only" aria-live="polite" data-filter-status></span>
 </nav>
 
+{% comment %} Industry R&D section hidden for the time being; remove this comment wrapper to restore it.
 {% if industry_projects.size > 0 %}
 <section class="band" data-section="industry">
   {% include section.html title="Industry Research &amp; Development" blurb="Research and development carried out with industry." id="industry" %}
@@ -31,6 +32,7 @@ permalink: /work/
   </div>
 </section>
 {% endif %}
+{% endcomment %}
 
 {% if papers.size > 0 %}
 <section class="band" data-section="research">
